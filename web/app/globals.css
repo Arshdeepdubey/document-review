@@ -1,0 +1,35 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.45 system-ui, sans-serif; color: #1a1a1a; background: #f7f7f8; }
+a { color: #2754c5; text-decoration: none; }
+.top { padding: 12px 24px; background: #fff; border-bottom: 1px solid #e3e3e6; font-weight: 600; }
+main { padding: 24px; max-width: 1300px; margin: 0 auto; }
+h1 { font-size: 20px; margin: 0 0 4px; }
+.muted { color: #6b6b73; }
+.card { background: #fff; border: 1px solid #e3e3e6; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #eee; vertical-align: top; }
+th { font-size: 12px; text-transform: uppercase; color: #6b6b73; }
+.row-click { cursor: pointer; }
+.row-click:hover { background: #fafaff; }
+button { font: inherit; padding: 5px 10px; border-radius: 6px; border: 1px solid #c9c9d0; background: #fff; cursor: pointer; }
+button.primary { background: #2754c5; color: #fff; border-color: #2754c5; }
+input, select { font: inherit; padding: 5px 8px; border: 1px solid #c9c9d0; border-radius: 6px; }
+.inline { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.b-queued, .b-extracting { background: #fff4d6; color: #8a5a00; }
+.b-extracted, .b-approved { background: #dcf5e3; color: #166b34; }
+.b-failed, .b-gap { background: #fde2e2; color: #a21c1c; }
+.b-pending { background: #e6ecff; color: #2754c5; }
+.b-corrected { background: #efe3ff; color: #6a2bb5; }
+.b-carried { background: #eeeeee; color: #555; }
+.b-superseded { background: #eee; color: #777; }
+
+.quote { font-family: ui-monospace, monospace; font-size: 12.5px; background: #fffbe6; padding: 2px 4px; border-radius: 4px; white-space: pre-wrap; }
+.prev { font-size: 12px; color: #8a5a00; margin-top: 4px; }
+tr.attention { background: #f5f8ff; }
+tr.gap { background: #fff6f6; }
+.layout { display: grid; grid-template-columns: 1fr 380px; gap: 16px; align-items: start; }
+.doctext { white-space: pre-wrap; font-family: ui-monospace, monospace; font-size: 12px; max-height: 70vh; overflow: auto; }
+mark { background: #ffe066; }
+.error { color: #a21c1c; }
